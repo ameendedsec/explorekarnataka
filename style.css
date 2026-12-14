@@ -124,7 +124,7 @@ img {
     position: relative;
     height: 100vh;
     min-height: 550px;
-    background: url('images/hero-bg.jpg') center/cover no-repeat;
+    background: url('images/hampi.webp') center/cover no-repeat;
     display: flex;
     align-items: center;
     justify-content: center;
